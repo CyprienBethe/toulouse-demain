@@ -1,10 +1,12 @@
 {
   "success": true,
   "complete": true,
-  "status": "SUCCÈS",
-  "warnings": [],
-  "date": "2026-11-30 13:34 UTC",
-  "run_url": "https://github.com/CyprienBethe/toulouse-demain/actions/runs/46428919089",
+  "status": "SUCCÈS AVEC AVERTISSEMENTS",
+  "warnings": [
+    "colomiers-labege / 2028 : le trajet le plus rapide n'emprunte pas la ligne C (futur)"
+  ],
+  "date": "2026-12-07 13:22 UTC",
+  "run_url": "https://github.com/CyprienBethe/toulouse-demain/actions/runs/47828224266",
   "outcomes": {
     "download": "success",
     "zone": "success",
@@ -20,10 +22,10 @@
       "url": "https://www.data.gouv.fr/api/1/datasets/r/64318177-f5b5-4144-a6be-2d0f22d26c77",
       "final_url": "https://data.toulouse-metropole.fr/explore/dataset/tisseo-gtfs/files/fc1dda89077cf37e4f7521760e0ef4e9/download/",
       "file": "build/raw/tisseo.gtfs.zip",
-      "bytes": 13358366,
-      "sha256": "d2799c383551936edba695cce0890e6684cab267a448c518915808ac3e73966c",
+      "bytes": 13018796,
+      "sha256": "01ac95f1983b075a4f96beb5fc23c50f32a208ca2891b301cda9b4e444dc3d3d",
       "last_modified": null,
-      "seconds": 3.5,
+      "seconds": 2.8,
       "attempts": 1,
       "page": "https://www.data.gouv.fr/datasets/tisseo-reseau-transport-urbain-toulousain"
     },
@@ -31,21 +33,21 @@
       "url": "https://eu.ftp.opendatasoft.com/sncf/plandata/Export_OpenData_SNCF_GTFS_NewTripId.zip",
       "final_url": "https://eu.ftp.opendatasoft.com/sncf/plandata/Export_OpenData_SNCF_GTFS_NewTripId.zip",
       "file": "build/raw/sncf-national.gtfs.zip",
-      "bytes": 5960783,
-      "sha256": "6524dc80fd92ec665dea731441fff0d2c1b18f20e62182bead493e75892f6cfa",
-      "last_modified": "Sun, 29 Nov 2026 20:48:30 GMT",
-      "seconds": 1.5,
+      "bytes": 6004268,
+      "sha256": "b8b71ac5ee52414c2ee85b0e033293a138269d412676d9447694807bd68b3730",
+      "last_modified": "Sun, 06 Dec 2026 20:44:46 GMT",
+      "seconds": 1.2,
       "attempts": 1,
       "page": "https://www.data.gouv.fr/datasets/horaires-sncf"
     },
     "osm": {
       "url": "https://download.geofabrik.de/europe/france/midi-pyrenees-latest.osm.pbf",
-      "final_url": "https://download.geofabrik.de/europe/france/midi-pyrenees/midi-pyrenees-261129.osm.pbf",
+      "final_url": "http://download.geofabrik.de/europe/france/midi-pyrenees/midi-pyrenees-261206.osm.pbf",
       "file": "build/raw/midi-pyrenees-latest.osm.pbf",
-      "bytes": 365304994,
-      "sha256": "591252026b0060be85d46239116e88daa4964e1ba6ec2e0d12f62971530a98d8",
-      "last_modified": "Mon, 30 Nov 2026 00:42:43 GMT",
-      "seconds": 65.3,
+      "bytes": 365710412,
+      "sha256": "e8aca8808c372b71e6f8067206745c9394842e25ae070a327ea00a3b35d7861c",
+      "last_modified": "Mon, 07 Dec 2026 00:21:59 GMT",
+      "seconds": 269.7,
       "attempts": 1,
       "page": "https://download.geofabrik.de/europe/france.html"
     }
@@ -60,33 +62,33 @@
     "bbox_format": "min_lon,min_lat,max_lon,max_lat (WGS84)",
     "stops_bbox": [
       1.1510467951802064,
-      43.39124076679435,
+      43.391240766794446,
       1.6905428807781353,
-      43.74990182866533
+      43.74990182866543
     ],
-    "stop_count": 5758,
+    "stop_count": 5762,
     "buffer_km": 10.0,
     "stops_span_km": 43.5,
     "source": "stops.txt du GTFS Tisséo"
   },
   "osm": {
-    "input_bytes": 365304994,
-    "output_bytes": 82894800,
+    "input_bytes": 365710412,
+    "output_bytes": 82938759,
     "bbox": "1.02706,43.30141,1.81453,43.83973",
-    "seconds": 11,
+    "seconds": 10,
     "osmium_version": "osmium version 1.16.0"
   },
   "sncf_kept": {
-    "trips": 1335,
-    "routes": 22,
-    "services": 278,
+    "trips": 1339,
+    "routes": 25,
+    "services": 251,
     "shapes": 0,
-    "stops": 120,
+    "stops": 125,
     "agencies": 2
   },
   "futur": {
     "present": true,
-    "bytes": 2267948,
+    "bytes": 2315801,
     "agency.txt": 1,
     "routes.txt": 2,
     "routes": [
@@ -94,7 +96,7 @@
       "B"
     ],
     "stops.txt": 105,
-    "trips.txt": 10922
+    "trips.txt": 11130
   },
   "otp_build": {
     "image": "docker.io/opentripplanner/opentripplanner:2.10.0",
@@ -103,23 +105,23 @@
     "exit_code": 0,
     "oom_killed": false,
     "timed_out": false,
-    "duration_seconds": 123,
-    "peak_container_memory_bytes": 5767067336,
-    "max_live_heap_after_gc_mib": 1334,
-    "graph_bytes": 87354689
+    "duration_seconds": 155,
+    "peak_container_memory_bytes": 4167192018,
+    "max_live_heap_after_gc_mib": 1281,
+    "graph_bytes": 86729859
   },
   "otp_serve": {
     "image": "docker.io/opentripplanner/opentripplanner:2.10.0",
     "xmx": "6g",
     "ready": true,
     "startup_seconds": 11,
-    "peak_container_memory_during_startup_bytes": 1116691496,
-    "container_memory_when_ready_bytes": 1119912722,
-    "container_memory_after_queries_bytes": 1205812068,
-    "max_live_heap_after_gc_mib": 734
+    "peak_container_memory_during_startup_bytes": 1157493686,
+    "container_memory_when_ready_bytes": 1078036791,
+    "container_memory_after_queries_bytes": 1180042264,
+    "max_live_heap_after_gc_mib": 352
   },
   "trips": {
-    "departure": "2026-12-01T08:30:00+01:00",
+    "departure": "2026-12-08T08:30:00+01:00",
     "feeds": {
       "tisseo": 1,
       "futur": 1,
@@ -198,15 +200,15 @@
         "mode": "transit",
         "results": {
           "actuel": {
-            "response_ms": 780,
+            "response_ms": 894,
             "routing_errors": [],
             "itineraries": [
               {
-                "start": "2026-12-01T08:37:22+01:00",
-                "end": "2026-12-01T09:14:08+01:00",
+                "start": "2026-12-08T08:37:22+01:00",
+                "end": "2026-12-08T09:14:27+01:00",
                 "minutes": 37,
                 "transfers": 0,
-                "walk_meters": 508,
+                "walk_meters": 531,
                 "legs": [
                   {
                     "mode": "WALK",
@@ -241,11 +243,11 @@
                 ]
               },
               {
-                "start": "2026-12-01T08:52:22+01:00",
-                "end": "2026-12-01T09:26:08+01:00",
+                "start": "2026-12-08T08:52:22+01:00",
+                "end": "2026-12-08T09:26:27+01:00",
                 "minutes": 34,
                 "transfers": 0,
-                "walk_meters": 508,
+                "walk_meters": 531,
                 "legs": [
                   {
                     "mode": "WALK",
@@ -280,11 +282,11 @@
                 ]
               },
               {
-                "start": "2026-12-01T09:06:22+01:00",
-                "end": "2026-12-01T09:34:08+01:00",
+                "start": "2026-12-08T09:06:22+01:00",
+                "end": "2026-12-08T09:34:27+01:00",
                 "minutes": 28,
                 "transfers": 0,
-                "walk_meters": 508,
+                "walk_meters": 531,
                 "legs": [
                   {
                     "mode": "WALK",
@@ -321,15 +323,15 @@
             ]
           },
           "2028": {
-            "response_ms": 238,
+            "response_ms": 313,
             "routing_errors": [],
             "itineraries": [
               {
-                "start": "2026-12-01T08:37:22+01:00",
-                "end": "2026-12-01T09:14:08+01:00",
+                "start": "2026-12-08T08:37:22+01:00",
+                "end": "2026-12-08T09:14:27+01:00",
                 "minutes": 37,
                 "transfers": 0,
-                "walk_meters": 508,
+                "walk_meters": 531,
                 "legs": [
                   {
                     "mode": "WALK",
@@ -364,11 +366,11 @@
                 ]
               },
               {
-                "start": "2026-12-01T08:52:22+01:00",
-                "end": "2026-12-01T09:26:08+01:00",
+                "start": "2026-12-08T08:52:22+01:00",
+                "end": "2026-12-08T09:26:27+01:00",
                 "minutes": 34,
                 "transfers": 0,
-                "walk_meters": 508,
+                "walk_meters": 531,
                 "legs": [
                   {
                     "mode": "WALK",
@@ -403,11 +405,11 @@
                 ]
               },
               {
-                "start": "2026-12-01T09:06:22+01:00",
-                "end": "2026-12-01T09:34:08+01:00",
+                "start": "2026-12-08T09:06:22+01:00",
+                "end": "2026-12-08T09:34:27+01:00",
                 "minutes": 28,
                 "transfers": 0,
-                "walk_meters": 508,
+                "walk_meters": 531,
                 "legs": [
                   {
                     "mode": "WALK",
@@ -471,12 +473,12 @@
         "mode": "transit",
         "results": {
           "actuel": {
-            "response_ms": 277,
+            "response_ms": 371,
             "routing_errors": [],
             "itineraries": [
               {
-                "start": "2026-12-01T08:31:00+01:00",
-                "end": "2026-12-01T08:51:21+01:00",
+                "start": "2026-12-08T08:31:00+01:00",
+                "end": "2026-12-08T08:51:21+01:00",
                 "minutes": 20,
                 "transfers": 1,
                 "walk_meters": 281,
@@ -524,11 +526,11 @@
                 ]
               },
               {
-                "start": "2026-12-01T08:30:28+01:00",
-                "end": "2026-12-01T09:01:21+01:00",
-                "minutes": 31,
+                "start": "2026-12-08T08:31:03+01:00",
+                "end": "2026-12-08T09:02:36+01:00",
+                "minutes": 32,
                 "transfers": 0,
-                "walk_meters": 1007,
+                "walk_meters": 1050,
                 "legs": [
                   {
                     "mode": "WALK",
@@ -563,11 +565,11 @@
                 ]
               },
               {
-                "start": "2026-12-01T08:31:43+01:00",
-                "end": "2026-12-01T09:02:36+01:00",
-                "minutes": 31,
-                "transfers": 0,
-                "walk_meters": 1007,
+                "start": "2026-12-08T08:34:05+01:00",
+                "end": "2026-12-08T09:03:51+01:00",
+                "minutes": 30,
+                "transfers": 1,
+                "walk_meters": 448,
                 "legs": [
                   {
                     "mode": "WALK",
@@ -575,8 +577,26 @@
                     "route": null,
                     "feed": null,
                     "from": "Gare Matabiau",
+                    "to": "Marengo-SNCF",
+                    "minutes": 6
+                  },
+                  {
+                    "mode": "SUBWAY",
+                    "line": "A",
+                    "route": "tisseo:line:61",
+                    "feed": "tisseo",
+                    "from": "Marengo-SNCF",
                     "to": "Jean Jaurès",
-                    "minutes": 14
+                    "minutes": 1
+                  },
+                  {
+                    "mode": "WALK",
+                    "line": null,
+                    "route": null,
+                    "feed": null,
+                    "from": "Jean Jaurès",
+                    "to": "Jean Jaurès",
+                    "minutes": 2
                   },
                   {
                     "mode": "SUBWAY",
@@ -604,12 +624,12 @@
             ]
           },
           "2028": {
-            "response_ms": 201,
+            "response_ms": 270,
             "routing_errors": [],
             "itineraries": [
               {
-                "start": "2026-12-01T08:31:00+01:00",
-                "end": "2026-12-01T08:52:12+01:00",
+                "start": "2026-12-08T08:31:00+01:00",
+                "end": "2026-12-08T08:52:12+01:00",
                 "minutes": 21,
                 "transfers": 1,
                 "walk_meters": 187,
@@ -657,8 +677,8 @@
                 ]
               },
               {
-                "start": "2026-12-01T08:31:02+01:00",
-                "end": "2026-12-01T09:03:27+01:00",
+                "start": "2026-12-08T08:31:02+01:00",
+                "end": "2026-12-08T09:03:27+01:00",
                 "minutes": 32,
                 "transfers": 0,
                 "walk_meters": 910,
@@ -696,8 +716,8 @@
                 ]
               },
               {
-                "start": "2026-12-01T08:32:17+01:00",
-                "end": "2026-12-01T09:04:42+01:00",
+                "start": "2026-12-08T08:32:17+01:00",
+                "end": "2026-12-08T09:04:42+01:00",
                 "minutes": 32,
                 "transfers": 0,
                 "walk_meters": 910,
@@ -764,12 +784,12 @@
         "mode": "transit",
         "results": {
           "actuel": {
-            "response_ms": 402,
+            "response_ms": 433,
             "routing_errors": [],
             "itineraries": [
               {
-                "start": "2026-12-01T08:43:00+01:00",
-                "end": "2026-12-01T09:28:00+01:00",
+                "start": "2026-12-08T08:43:00+01:00",
+                "end": "2026-12-08T09:28:00+01:00",
                 "minutes": 45,
                 "transfers": 1,
                 "walk_meters": 0,
@@ -798,8 +818,8 @@
                 ]
               },
               {
-                "start": "2026-12-01T09:15:00+01:00",
-                "end": "2026-12-01T10:12:07+01:00",
+                "start": "2026-12-08T09:15:00+01:00",
+                "end": "2026-12-08T10:12:07+01:00",
                 "minutes": 57,
                 "transfers": 2,
                 "walk_meters": 677,
@@ -865,8 +885,8 @@
                 ]
               },
               {
-                "start": "2026-12-01T09:15:00+01:00",
-                "end": "2026-12-01T10:23:00+01:00",
+                "start": "2026-12-08T09:15:00+01:00",
+                "end": "2026-12-08T10:23:00+01:00",
                 "minutes": 68,
                 "transfers": 1,
                 "walk_meters": 0,
@@ -897,12 +917,12 @@
             ]
           },
           "2028": {
-            "response_ms": 282,
+            "response_ms": 276,
             "routing_errors": [],
             "itineraries": [
               {
-                "start": "2026-12-01T08:30:25+01:00",
-                "end": "2026-12-01T09:18:46+01:00",
+                "start": "2026-12-08T08:33:20+01:00",
+                "end": "2026-12-08T09:21:41+01:00",
                 "minutes": 48,
                 "transfers": 0,
                 "walk_meters": 707,
@@ -940,8 +960,8 @@
                 ]
               },
               {
-                "start": "2026-12-01T08:33:50+01:00",
-                "end": "2026-12-01T09:22:11+01:00",
+                "start": "2026-12-08T08:36:45+01:00",
+                "end": "2026-12-08T09:25:06+01:00",
                 "minutes": 48,
                 "transfers": 0,
                 "walk_meters": 707,
@@ -979,42 +999,33 @@
                 ]
               },
               {
-                "start": "2026-12-01T08:37:15+01:00",
-                "end": "2026-12-01T09:25:36+01:00",
-                "minutes": 48,
-                "transfers": 0,
-                "walk_meters": 707,
+                "start": "2026-12-08T08:43:00+01:00",
+                "end": "2026-12-08T09:28:00+01:00",
+                "minutes": 45,
+                "transfers": 1,
+                "walk_meters": 0,
                 "legs": [
                   {
-                    "mode": "WALK",
-                    "line": null,
-                    "route": null,
-                    "feed": null,
-                    "from": "Colomiers gare",
-                    "to": "Colomiers - Gare",
-                    "minutes": 4
+                    "mode": "RAIL",
+                    "line": "C6",
+                    "route": "sncf:FR:Line::DDEF5935-0332-4ED5-B499-5C664AF7CF05:",
+                    "feed": "sncf",
+                    "from": "Colomiers",
+                    "to": "Toulouse Matabiau",
+                    "minutes": 23
                   },
                   {
-                    "mode": "SUBWAY",
-                    "line": "C",
-                    "route": "futur:FUT_C",
-                    "feed": "futur",
-                    "from": "Colomiers - Gare",
-                    "to": "Diagora",
-                    "minutes": 35
-                  },
-                  {
-                    "mode": "WALK",
-                    "line": null,
-                    "route": null,
-                    "feed": null,
-                    "from": "Diagora",
-                    "to": "Labège",
-                    "minutes": 10
+                    "mode": "RAIL",
+                    "line": "K3",
+                    "route": "sncf:FR:Line::E5FF5D61-7D3C-4DDA-9663-3C36510681CF:",
+                    "feed": "sncf",
+                    "from": "Toulouse Matabiau",
+                    "to": "Labège Innopole",
+                    "minutes": 9
                   }
                 ],
                 "feeds": [
-                  "futur"
+                  "sncf"
                 ]
               }
             ]
@@ -1047,12 +1058,12 @@
         "mode": "transit",
         "results": {
           "actuel": {
-            "response_ms": 296,
+            "response_ms": 326,
             "routing_errors": [],
             "itineraries": [
               {
-                "start": "2026-12-01T08:43:00+01:00",
-                "end": "2026-12-01T09:35:57+01:00",
+                "start": "2026-12-08T08:43:00+01:00",
+                "end": "2026-12-08T09:35:57+01:00",
                 "minutes": 53,
                 "transfers": 1,
                 "walk_meters": 581,
@@ -1090,8 +1101,8 @@
                 ]
               },
               {
-                "start": "2026-12-01T08:55:00+01:00",
-                "end": "2026-12-01T10:02:35+01:00",
+                "start": "2026-12-08T08:55:00+01:00",
+                "end": "2026-12-08T10:02:35+01:00",
                 "minutes": 68,
                 "transfers": 3,
                 "walk_meters": 598,
@@ -1175,8 +1186,8 @@
                 ]
               },
               {
-                "start": "2026-12-01T09:15:00+01:00",
-                "end": "2026-12-01T10:15:35+01:00",
+                "start": "2026-12-08T09:15:00+01:00",
+                "end": "2026-12-08T10:15:35+01:00",
                 "minutes": 61,
                 "transfers": 2,
                 "walk_meters": 456,
@@ -1244,12 +1255,12 @@
             ]
           },
           "2028": {
-            "response_ms": 245,
+            "response_ms": 240,
             "routing_errors": [],
             "itineraries": [
               {
-                "start": "2026-12-01T08:30:25+01:00",
-                "end": "2026-12-01T09:08:49+01:00",
+                "start": "2026-12-08T08:33:20+01:00",
+                "end": "2026-12-08T09:11:44+01:00",
                 "minutes": 38,
                 "transfers": 0,
                 "walk_meters": 126,
@@ -1278,8 +1289,8 @@
                 ]
               },
               {
-                "start": "2026-12-01T08:33:50+01:00",
-                "end": "2026-12-01T09:12:14+01:00",
+                "start": "2026-12-08T08:36:45+01:00",
+                "end": "2026-12-08T09:15:09+01:00",
                 "minutes": 38,
                 "transfers": 0,
                 "walk_meters": 126,
@@ -1308,8 +1319,8 @@
                 ]
               },
               {
-                "start": "2026-12-01T08:37:15+01:00",
-                "end": "2026-12-01T09:15:39+01:00",
+                "start": "2026-12-08T08:40:10+01:00",
+                "end": "2026-12-08T09:18:34+01:00",
                 "minutes": 38,
                 "transfers": 0,
                 "walk_meters": 126,
@@ -1367,12 +1378,12 @@
         "mode": "walk",
         "results": {
           "actuel": {
-            "response_ms": 16,
+            "response_ms": 22,
             "routing_errors": [],
             "itineraries": [
               {
-                "start": "2026-12-01T08:30:00+01:00",
-                "end": "2026-12-01T08:46:49+01:00",
+                "start": "2026-12-08T08:30:00+01:00",
+                "end": "2026-12-08T08:46:49+01:00",
                 "minutes": 17,
                 "transfers": 0,
                 "walk_meters": 1184,
@@ -1419,12 +1430,12 @@
         "mode": "bicycle",
         "results": {
           "actuel": {
-            "response_ms": 103,
+            "response_ms": 114,
             "routing_errors": [],
             "itineraries": [
               {
-                "start": "2026-12-01T08:30:00+01:00",
-                "end": "2026-12-01T09:07:58+01:00",
+                "start": "2026-12-08T08:30:00+01:00",
+                "end": "2026-12-08T09:07:58+01:00",
                 "minutes": 38,
                 "transfers": 0,
                 "walk_meters": 0,
@@ -1467,7 +1478,9 @@
       }
     ],
     "failures": [],
-    "warnings": [],
+    "warnings": [
+      "colomiers-labege / 2028 : le trajet le plus rapide n'emprunte pas la ligne C (futur)"
+    ],
     "success": true
   }
 }
